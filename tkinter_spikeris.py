@@ -13,6 +13,7 @@ piemera_dati = [
     {"nosaukums": "Interstellar", "tips": "Filma", "statuss": "Pabeigts"},
     {"nosaukums": "Hollow Knight", "tips": "Spēle", "statuss": "Plānots"},
     {"nosaukums": "Dune: Part Two", "tips": "Filma", "statuss": "Plānots"},
+    {"nosaukums": "Outer Wilds", "tips": "Spēle", "statuss": "Pabeigts"},
 ]
 
 
